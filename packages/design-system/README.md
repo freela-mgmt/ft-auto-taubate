@@ -1,0 +1,1 @@
+Display / Body · Syncopate, Space Mono · tokens em config-tailwind. Botões e cabeçalho em apps/web/src/app.

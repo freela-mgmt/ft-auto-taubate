@@ -1,0 +1,1 @@
+Emil · entrada única e curta para guiar a leitura. Palco escuro de ponta a ponta com tipografia na base e troca de planos no scroll. Controle de seleção imediato, transições de 220 ms, foco visível, sem captura de rolagem. Sem som.

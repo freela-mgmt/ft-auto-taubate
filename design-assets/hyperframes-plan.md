@@ -1,0 +1,3 @@
+https://www.rideradian.com/
+{'stage': 'Palco escuro de ponta a ponta com tipografia na base e troca de planos no scroll.', 'source': 'Apresentação da motocicleta elétrica em sequência de quadros por rolagem', 'measurement': 'reference/{1366,390}dom.json + states quando acessíveis. Dimensões em CSS px. Capturas parciais por banners, loaders ou contexto WebGL. Velocidades originais desconhecidas.', 'adaptation': 'Abertura, três motivos de contato, rotas. Sem loja, preços, jogo ou 3D. Fotografias ilustrativas em cover.', 'slots': [4489749, 190574, 3807811], 'progress': 'scroll 0–85vh reversível', 'catalog': 'C', 'applied': 'C'}
+Movimento reduzido e economia de dados mantêm a primeira imagem. Composição editável em research/ft-auto-taubate/motion. 

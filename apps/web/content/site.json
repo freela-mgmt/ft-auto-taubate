@@ -1,0 +1,27 @@
+{
+  "brand": "FT Auto",
+  "sub": "Mecânica • Centro",
+  "title": "FT AUTO",
+  "desc": "Seu carro deu algum sinal diferente? Fale com a oficina na Rua Humaitá.",
+  "cta": "Falar com a oficina",
+  "section": "Antes de vir",
+  "items": [
+    [
+      "O veículo",
+      "Envie o modelo, o ano e a quilometragem para começar a conversa."
+    ],
+    [
+      "O que mudou",
+      "Descreva o ruído, a luz no painel ou a mudança que você percebeu ao dirigir."
+    ],
+    [
+      "A visita",
+      "Confira a disponibilidade da equipe para avaliar o carro na oficina."
+    ]
+  ],
+  "address": "R. Humaitá, 179 - Centro, Taubaté - SP, 12010-750",
+  "number": "5512997367972",
+  "name": "FT Auto mecânica",
+  "slug": "ft-auto-taubate",
+  "mode": "C"
+}
